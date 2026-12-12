@@ -26,7 +26,7 @@ These ten Google Colab notebooks produced every number, table and figure in the 
 
 ## Notes
 
-- Run on Google Colab with an NVIDIA L4 GPU and PyTorch 2.14.
+- Run on Google Colab with an NVIDIA L4 or T4 GPU and PyTorch 2.14.
 - Run names: S-384 (baseline), S-384-bal (image-balanced), S-384-cb (class-balanced), S-768c (768 px crops; -cb and -jit variants), S-768up (768 px image downsampled to 384 px). The suffix -b2 marks the matched software build.
 - The labelled subset is fixed (`LABEL_SEED = 42`); training seeds are 42, 43 and 44.
 - The last cell of notebook 10 was added for this release and recomputes the uniform-reduction numbers in Section 2.1.
