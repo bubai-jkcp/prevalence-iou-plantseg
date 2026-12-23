@@ -7,7 +7,6 @@ These ten Google Colab notebooks produced every number, table and figure in the 
 ## Data
 
 - **PlantSeg** is available from its authors. The notebooks expect it at `/content/drive/MyDrive/plantseg.zip` and save results to `/content/drive/MyDrive`.
-- **Result files** (per-image threshold sweeps and JSON summaries) are attached to release v1.0. Model weights are not included.
 
 ## Notebooks
 
