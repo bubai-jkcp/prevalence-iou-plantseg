@@ -1,0 +1,31 @@
+sheet	pair	hamming	mirror	photo_a	split_a	photo_b	split_b	same_url	same_photograph
+inside_1.png	inside #1	6	FALSE	banana_panama_disease_109	val	banana_panama_disease_25	train	TRUE	yes
+inside_1.png	inside #2	6	FALSE	citrus_canker_17	val	citrus_canker_60	test	FALSE	yes
+inside_1.png	inside #3	6	FALSE	citrus_canker_202	val	citrus_canker_233	train	FALSE	yes
+inside_1.png	inside #4	6	FALSE	ginger_sheath_blight_68	train	rice_sheath_blight_148	test	FALSE	yes
+inside_1.png	inside #5	6	FALSE	grape_downy_mildew_194	val	grape_downy_mildew_86	train	FALSE	yes
+inside_1.png	inside #6	6	FALSE	peach_brown_rot_Bing_0072	val	peach_brown_rot_Bing_0136	train	TRUE	yes
+inside_1.png	inside #7	6	FALSE	potato_early_blight_google_0018	test	tomato_early_blight_google_0101	train	FALSE	yes
+inside_1.png	inside #8	6	FALSE	tomato_early_blight_173	test	tomato_early_blight_28	val	FALSE	yes
+inside_1.png	inside #9	6	FALSE	tomato_early_blight_29	train	tomato_septoria_leaf_spot_243	test	FALSE	yes
+inside_1.png	inside #10	6	TRUE	tomato_leaf_mold_137	train	tomato_leaf_mold_151	test	FALSE	yes
+inside_1.png	inside #11	6	TRUE	wheat_head_scab_Baidu_0197	train	wheat_head_scab_Baidu_0310	test	FALSE	yes
+inside_1.png	inside #12	6	TRUE	wheat_head_scab_Baidu_0303	train	wheat_head_scab_Baidu_0310	test	FALSE	yes
+inside_2.png	inside #13	6	FALSE	wheat_powdery_mildew_Baidu_0049	test	wheat_powdery_mildew_Baidu_0194	train	FALSE	yes
+inside_2.png	inside #14	6	FALSE	zucchini_downy_mildew_Bing_0003	val	zucchini_downy_mildew_Bing_0105	train	FALSE	yes
+outside_1.png	outside #1	8	FALSE	carrot_alternaria_leaf_blight_Bing_0000	val	carrot_alternaria_leaf_blight_Google_0060	test	FALSE	yes
+outside_1.png	outside #2	8	FALSE	carrot_alternaria_leaf_blight_Google_0026	train	carrot_alternaria_leaf_blight_Google_0060	test	FALSE	yes
+outside_1.png	outside #3	8	FALSE	citrus_canker_255	test	citrus_canker_44	train	FALSE	yes
+outside_1.png	outside #4	8	FALSE	eggplant_cercospora_leaf_spot_182	train	eggplant_cercospora_leaf_spot_33	test	FALSE	yes
+outside_1.png	outside #5	8	FALSE	grape_downy_mildew_1	train	grape_downy_mildew_251	test	FALSE	yes
+outside_1.png	outside #6	8	FALSE	grape_downy_mildew_269	train	grape_downy_mildew_275	test	FALSE	yes
+outside_1.png	outside #7	8	FALSE	peach_brown_rot_Bing_0000	test	peach_brown_rot_Bing_0341	train	FALSE	yes
+outside_1.png	outside #8	8	FALSE	raspberry_yellow_rust_Bing_0101	test	raspberry_yellow_rust_Google_0014	train	TRUE	yes
+outside_1.png	outside #9	8	FALSE	rice_blast_146	train	rice_blast_google_0052	test	FALSE	yes
+outside_1.png	outside #10	8	FALSE	tomato_early_blight_136	test	tomato_early_blight_47	val	FALSE	yes
+outside_1.png	outside #11	8	FALSE	tomato_early_blight_136	test	tomato_early_blight_193	train	FALSE	yes
+outside_1.png	outside #12	8	FALSE	tomato_early_blight_62	test	tomato_septoria_leaf_spot_google_0050	train	FALSE	yes
+outside_2.png	outside #13	8	FALSE	tomato_early_blight_google_0291	test	tomato_septoria_leaf_spot_google_0050	train	FALSE	yes
+outside_2.png	outside #14	8	FALSE	wheat_bacterial_leaf_streak_(black_chaff)_Bing_0008	train	wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (10)	test	FALSE	yes
+outside_2.png	outside #15	8	FALSE	wheat_stem_rust_Baidu_0127	test	wheat_stem_rust_Baidu_0252	train	FALSE	yes
+outside_2.png	outside #16	8	FALSE	wheat_stripe_rust_Bing_0162	train	wheat_stripe_rust_Google_0148	test	FALSE	yes
