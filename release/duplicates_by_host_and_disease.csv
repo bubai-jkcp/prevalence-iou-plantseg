@@ -1,0 +1,297 @@
+split,level,name,official,clean
+val,plant,Apple,46,45
+val,plant,Banana,36,26
+val,plant,Basil,3,3
+val,plant,Bean,16,16
+val,plant,Bell pepper,24,19
+val,plant,Blueberry,18,16
+val,plant,Broccoli,10,6
+val,plant,Cabbage,22,15
+val,plant,Carrot,11,7
+val,plant,Cauliflower,6,4
+val,plant,Celery,3,3
+val,plant,Cherry,11,11
+val,plant,Citrus,42,29
+val,plant,Coffee,21,16
+val,plant,Corn,46,46
+val,plant,Cucumber,40,31
+val,plant,Eggplant,12,9
+val,plant,Garlic,17,16
+val,plant,Ginger,9,9
+val,plant,Grape,44,36
+val,plant,Lettuce,8,8
+val,plant,Maple,7,7
+val,plant,Peach,32,27
+val,plant,Plum,11,9
+val,plant,Potato,16,14
+val,plant,Raspberry,10,8
+val,plant,Rice,6,6
+val,plant,Soybean,46,36
+val,plant,Squash,13,13
+val,plant,Strawberry,6,6
+val,plant,Tobacco,11,8
+val,plant,Tomato,74,63
+val,plant,Wheat,137,96
+val,plant,Zucchini,32,24
+val,disease,apple black rot,8,8
+val,disease,apple mosaic virus,8,7
+val,disease,apple rust,12,12
+val,disease,apple scab,18,18
+val,disease,banana anthracnose,6,6
+val,disease,banana black leaf streak,10,6
+val,disease,banana bunchy top,9,4
+val,disease,banana cigar end rot,2,2
+val,disease,banana cordana leaf spot,3,3
+val,disease,banana panama disease,6,5
+val,disease,basil downy mildew,3,3
+val,disease,bean halo blight,5,5
+val,disease,bean mosaic virus,4,4
+val,disease,bean rust,7,7
+val,disease,bell pepper bacterial spot,8,5
+val,disease,bell pepper blossom end rot,11,11
+val,disease,bell pepper frogeye leaf spot,3,2
+val,disease,bell pepper powdery mildew,2,1
+val,disease,blueberry anthracnose,3,2
+val,disease,blueberry botrytis blight,3,2
+val,disease,blueberry mummy berry,4,4
+val,disease,blueberry rust,3,3
+val,disease,blueberry scorch,5,5
+val,disease,broccoli alternaria leaf spot,6,3
+val,disease,broccoli downy mildew,2,2
+val,disease,broccoli ring spot,2,1
+val,disease,cabbage alternaria leaf spot,6,4
+val,disease,cabbage black rot,11,7
+val,disease,cabbage downy mildew,5,4
+val,disease,carrot alternaria leaf blight,6,3
+val,disease,carrot cavity spot,4,4
+val,disease,carrot cercospora leaf blight,1,0
+val,disease,cauliflower alternaria leaf spot,3,2
+val,disease,cauliflower bacterial soft rot,3,2
+val,disease,celery anthracnose,1,1
+val,disease,celery early blight,2,2
+val,disease,cherry leaf spot,8,8
+val,disease,cherry powdery mildew,3,3
+val,disease,citrus canker,33,21
+val,disease,citrus greening disease,9,8
+val,disease,coffee berry blotch,7,3
+val,disease,coffee black rot,1,1
+val,disease,coffee brown eye spot,2,1
+val,disease,coffee leaf rust,11,11
+val,disease,corn gray leaf spot,10,10
+val,disease,corn northern leaf blight,9,9
+val,disease,corn rust,13,13
+val,disease,corn smut,14,14
+val,disease,cucumber angular leaf spot,14,11
+val,disease,cucumber bacterial wilt,10,10
+val,disease,cucumber powdery mildew,16,10
+val,disease,eggplant cercospora leaf spot,5,4
+val,disease,eggplant phomopsis fruit rot,5,4
+val,disease,eggplant phytophthora blight,2,1
+val,disease,garlic leaf blight,8,8
+val,disease,garlic rust,9,8
+val,disease,ginger leaf spot,1,1
+val,disease,ginger sheath blight,8,8
+val,disease,grape black rot,10,10
+val,disease,grape downy mildew,21,17
+val,disease,grape leaf spot,8,5
+val,disease,grapevine leafroll disease,5,4
+val,disease,lettuce downy mildew,5,5
+val,disease,lettuce mosaic virus,3,3
+val,disease,maple tar spot,7,7
+val,disease,peach anthracnose,2,2
+val,disease,peach brown rot,9,7
+val,disease,peach leaf curl,15,13
+val,disease,peach scab,6,5
+val,disease,plum bacterial spot,1,1
+val,disease,plum brown rot,2,1
+val,disease,plum pocket disease,3,3
+val,disease,plum pox virus,3,2
+val,disease,plum rust,2,2
+val,disease,potato early blight,9,7
+val,disease,potato late blight,7,7
+val,disease,raspberry fire blight,3,2
+val,disease,raspberry gray mold,2,1
+val,disease,raspberry leaf spot,2,2
+val,disease,raspberry yellow rust,3,3
+val,disease,rice blast,3,3
+val,disease,rice sheath blight,3,3
+val,disease,soybean bacterial blight,6,5
+val,disease,soybean brown spot,3,3
+val,disease,soybean downy mildew,6,3
+val,disease,soybean frog eye leaf spot,13,10
+val,disease,soybean mosaic,11,9
+val,disease,soybean rust,7,6
+val,disease,squash powdery mildew,13,13
+val,disease,strawberry anthracnose,3,3
+val,disease,strawberry leaf scorch,3,3
+val,disease,tobacco blue mold,3,3
+val,disease,tobacco brown spot,5,3
+val,disease,tobacco frogeye leaf spot,1,0
+val,disease,tobacco mosaic virus,2,2
+val,disease,tomato bacterial leaf spot,9,8
+val,disease,tomato early blight,16,14
+val,disease,tomato late blight,14,12
+val,disease,tomato leaf mold,13,11
+val,disease,tomato mosaic virus,5,3
+val,disease,tomato septoria leaf spot,13,11
+val,disease,tomato yellow leaf curl virus,4,4
+val,disease,wheat bacterial leaf streak (black chaff),11,9
+val,disease,wheat head scab,25,17
+val,disease,wheat leaf rust,7,5
+val,disease,wheat loose smut,15,10
+val,disease,wheat powdery mildew,24,17
+val,disease,wheat septoria blotch,19,13
+val,disease,wheat stem rust,11,9
+val,disease,wheat stripe rust,25,16
+val,disease,zucchini bacterial wilt,7,6
+val,disease,zucchini downy mildew,3,2
+val,disease,zucchini powdery mildew,16,10
+val,disease,zucchini yellow mosaic virus,6,6
+test,plant,Apple,82,73
+test,plant,Banana,74,68
+test,plant,Basil,10,10
+test,plant,Bean,30,26
+test,plant,Bell pepper,36,26
+test,plant,Blueberry,27,26
+test,plant,Broccoli,17,9
+test,plant,Cabbage,38,29
+test,plant,Carrot,20,16
+test,plant,Cauliflower,8,5
+test,plant,Celery,8,7
+test,plant,Cherry,18,18
+test,plant,Citrus,83,65
+test,plant,Coffee,40,25
+test,plant,Corn,84,83
+test,plant,Cucumber,78,59
+test,plant,Eggplant,20,17
+test,plant,Garlic,31,25
+test,plant,Ginger,18,12
+test,plant,Grape,76,63
+test,plant,Lettuce,19,18
+test,plant,Maple,11,10
+test,plant,Peach,60,50
+test,plant,Plum,25,19
+test,plant,Potato,27,22
+test,plant,Raspberry,12,8
+test,plant,Rice,21,15
+test,plant,Soybean,98,71
+test,plant,Squash,35,28
+test,plant,Strawberry,10,10
+test,plant,Tobacco,26,15
+test,plant,Tomato,133,105
+test,plant,Wheat,231,165
+test,plant,Zucchini,55,44
+test,disease,apple black rot,12,10
+test,disease,apple mosaic virus,13,11
+test,disease,apple rust,22,20
+test,disease,apple scab,35,32
+test,disease,banana anthracnose,9,9
+test,disease,banana black leaf streak,25,23
+test,disease,banana bunchy top,13,12
+test,disease,banana cigar end rot,9,7
+test,disease,banana cordana leaf spot,8,8
+test,disease,banana panama disease,10,9
+test,disease,basil downy mildew,10,10
+test,disease,bean halo blight,6,6
+test,disease,bean mosaic virus,10,9
+test,disease,bean rust,14,11
+test,disease,bell pepper bacterial spot,11,7
+test,disease,bell pepper blossom end rot,16,12
+test,disease,bell pepper frogeye leaf spot,5,4
+test,disease,bell pepper powdery mildew,4,3
+test,disease,blueberry anthracnose,4,4
+test,disease,blueberry botrytis blight,3,3
+test,disease,blueberry mummy berry,5,5
+test,disease,blueberry rust,9,9
+test,disease,blueberry scorch,6,5
+test,disease,broccoli alternaria leaf spot,11,5
+test,disease,broccoli downy mildew,3,2
+test,disease,broccoli ring spot,3,2
+test,disease,cabbage alternaria leaf spot,9,5
+test,disease,cabbage black rot,19,15
+test,disease,cabbage downy mildew,10,9
+test,disease,carrot alternaria leaf blight,7,5
+test,disease,carrot cavity spot,9,9
+test,disease,carrot cercospora leaf blight,4,2
+test,disease,cauliflower alternaria leaf spot,4,2
+test,disease,cauliflower bacterial soft rot,4,3
+test,disease,celery anthracnose,3,2
+test,disease,celery early blight,5,5
+test,disease,cherry leaf spot,12,12
+test,disease,cherry powdery mildew,6,6
+test,disease,citrus canker,65,47
+test,disease,citrus greening disease,18,18
+test,disease,coffee berry blotch,15,6
+test,disease,coffee brown eye spot,4,1
+test,disease,coffee leaf rust,21,18
+test,disease,corn gray leaf spot,17,17
+test,disease,corn northern leaf blight,18,17
+test,disease,corn rust,23,23
+test,disease,corn smut,26,26
+test,disease,cucumber angular leaf spot,30,25
+test,disease,cucumber bacterial wilt,19,16
+test,disease,cucumber powdery mildew,29,18
+test,disease,eggplant cercospora leaf spot,6,4
+test,disease,eggplant phomopsis fruit rot,7,6
+test,disease,eggplant phytophthora blight,7,7
+test,disease,garlic leaf blight,13,10
+test,disease,garlic rust,18,15
+test,disease,ginger leaf spot,5,4
+test,disease,ginger sheath blight,13,8
+test,disease,grape black rot,18,17
+test,disease,grape downy mildew,42,33
+test,disease,grape leaf spot,11,8
+test,disease,grapevine leafroll disease,5,5
+test,disease,lettuce downy mildew,13,13
+test,disease,lettuce mosaic virus,6,5
+test,disease,maple tar spot,11,10
+test,disease,peach anthracnose,2,2
+test,disease,peach brown rot,19,15
+test,disease,peach leaf curl,27,25
+test,disease,peach rust,1,1
+test,disease,peach scab,11,7
+test,disease,plum bacterial spot,3,2
+test,disease,plum brown rot,9,7
+test,disease,plum pocket disease,4,4
+test,disease,plum pox virus,5,3
+test,disease,plum rust,4,3
+test,disease,potato early blight,9,7
+test,disease,potato late blight,18,15
+test,disease,raspberry fire blight,4,2
+test,disease,raspberry gray mold,2,2
+test,disease,raspberry leaf spot,1,1
+test,disease,raspberry yellow rust,5,3
+test,disease,rice blast,11,10
+test,disease,rice sheath blight,10,5
+test,disease,soybean bacterial blight,14,9
+test,disease,soybean brown spot,10,8
+test,disease,soybean downy mildew,14,10
+test,disease,soybean frog eye leaf spot,29,19
+test,disease,soybean mosaic,17,15
+test,disease,soybean rust,14,10
+test,disease,squash powdery mildew,35,28
+test,disease,strawberry anthracnose,7,7
+test,disease,strawberry leaf scorch,3,3
+test,disease,tobacco blue mold,6,3
+test,disease,tobacco brown spot,11,6
+test,disease,tobacco frogeye leaf spot,4,2
+test,disease,tobacco mosaic virus,5,4
+test,disease,tomato bacterial leaf spot,17,12
+test,disease,tomato early blight,34,24
+test,disease,tomato late blight,19,18
+test,disease,tomato leaf mold,18,14
+test,disease,tomato mosaic virus,9,7
+test,disease,tomato septoria leaf spot,20,15
+test,disease,tomato yellow leaf curl virus,16,15
+test,disease,wheat bacterial leaf streak (black chaff),19,12
+test,disease,wheat head scab,44,28
+test,disease,wheat leaf rust,15,13
+test,disease,wheat loose smut,25,20
+test,disease,wheat powdery mildew,35,27
+test,disease,wheat septoria blotch,28,18
+test,disease,wheat stem rust,22,14
+test,disease,wheat stripe rust,43,33
+test,disease,zucchini bacterial wilt,12,11
+test,disease,zucchini downy mildew,5,5
+test,disease,zucchini powdery mildew,27,17
+test,disease,zucchini yellow mosaic virus,11,11

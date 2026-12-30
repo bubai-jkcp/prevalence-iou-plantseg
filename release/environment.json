@@ -1,0 +1,252 @@
+{
+ "python": "3.13.18",
+ "numpy": "2.4.6",
+ "scipy": "1.16.3",
+ "pillow": "13.0.0",
+ "opencv": "5.1.0",
+ "training": {
+  "S-384-b2_seed42": {
+   "torch": "2.14.1+cu130",
+   "torchvision": "0.29.1+cu130",
+   "cuda": "13.0",
+   "cudnn": 92800,
+   "gpu": "NVIDIA L4",
+   "rn50": "resnet50-11ad3fa6.pth:11ad3fa62ca79e40"
+  },
+  "S-384-b2_seed43": {
+   "torch": "2.14.1+cu130",
+   "torchvision": "0.29.1+cu130",
+   "cuda": "13.0",
+   "cudnn": 92800,
+   "gpu": "NVIDIA L4",
+   "driver": "580.82.07",
+   "cpus": 12,
+   "workers": 2,
+   "rn50": "resnet50-11ad3fa6.pth:11ad3fa62ca79e40",
+   "determinism": "off",
+   "det_actual": false,
+   "cublas_ws": null
+  },
+  "S-384-b2_seed44": {
+   "torch": "2.14.1+cu130",
+   "torchvision": "0.29.1+cu130",
+   "cuda": "13.0",
+   "cudnn": 92800,
+   "gpu": "NVIDIA L4",
+   "driver": "580.82.07",
+   "cpus": 12,
+   "workers": 2,
+   "rn50": "resnet50-11ad3fa6.pth:11ad3fa62ca79e40",
+   "determinism": "off",
+   "det_actual": false,
+   "cublas_ws": null
+  },
+  "S-384-bal-b2-det_seed42": {
+   "torch": "2.14.1+cu130",
+   "torchvision": "0.29.1+cu130",
+   "cuda": "13.0",
+   "cudnn": 92800,
+   "gpu": "NVIDIA L4",
+   "rn50": "resnet50-11ad3fa6.pth:11ad3fa62ca79e40",
+   "determinism": "strict"
+  },
+  "S-384-bal-b2_seed42": {
+   "torch": "2.14.1+cu130",
+   "torchvision": "0.29.1+cu130",
+   "cuda": "13.0",
+   "cudnn": 92800,
+   "gpu": "NVIDIA L4",
+   "rn50": "resnet50-11ad3fa6.pth:11ad3fa62ca79e40",
+   "determinism": "off"
+  },
+  "S-384-bal-b2_seed43": {
+   "torch": "2.14.1+cu130",
+   "torchvision": "0.29.1+cu130",
+   "cuda": "13.0",
+   "cudnn": 92800,
+   "gpu": "NVIDIA L4",
+   "driver": "580.82.07",
+   "cpus": 12,
+   "workers": 2,
+   "rn50": "resnet50-11ad3fa6.pth:11ad3fa62ca79e40",
+   "determinism": "off",
+   "det_actual": false,
+   "cublas_ws": null
+  },
+  "S-384-bal-b2_seed44": {
+   "torch": "2.14.1+cu130",
+   "torchvision": "0.29.1+cu130",
+   "cuda": "13.0",
+   "cudnn": 92800,
+   "gpu": "NVIDIA L4",
+   "driver": "580.82.07",
+   "cpus": 12,
+   "workers": 2,
+   "rn50": "resnet50-11ad3fa6.pth:11ad3fa62ca79e40",
+   "determinism": "off",
+   "det_actual": false,
+   "cublas_ws": null
+  },
+  "S-384-bal_seed42": {
+   "torch": "2.14.1+cu130",
+   "torchvision": "0.29.1+cu130",
+   "cuda": "13.0",
+   "cudnn": 92800,
+   "gpu": "NVIDIA L4",
+   "rn50": "resnet50-11ad3fa6.pth:11ad3fa62ca79e40"
+  },
+  "S-384-cb-b2_seed42": {
+   "torch": "2.14.1+cu130",
+   "torchvision": "0.29.1+cu130",
+   "cuda": "13.0",
+   "cudnn": 92800,
+   "gpu": "NVIDIA L4",
+   "driver": "580.82.07",
+   "cpus": 12,
+   "workers": 2,
+   "rn50": "resnet50-11ad3fa6.pth:11ad3fa62ca79e40",
+   "determinism": "off",
+   "det_actual": false,
+   "cublas_ws": null
+  },
+  "S-384-cb-b2_seed43": {
+   "torch": "2.14.1+cu130",
+   "torchvision": "0.29.1+cu130",
+   "cuda": "13.0",
+   "cudnn": 92800,
+   "gpu": "NVIDIA L4",
+   "driver": "580.82.07",
+   "cpus": 12,
+   "workers": 2,
+   "rn50": "resnet50-11ad3fa6.pth:11ad3fa62ca79e40",
+   "determinism": "off",
+   "det_actual": false,
+   "cublas_ws": null
+  },
+  "S-384-cb-b2_seed44": {
+   "torch": "2.14.1+cu130",
+   "torchvision": "0.29.1+cu130",
+   "cuda": "13.0",
+   "cudnn": 92800,
+   "gpu": "NVIDIA L4",
+   "driver": "580.82.07",
+   "cpus": 12,
+   "workers": 2,
+   "rn50": "resnet50-11ad3fa6.pth:11ad3fa62ca79e40",
+   "determinism": "off",
+   "det_actual": false,
+   "cublas_ws": null
+  },
+  "S-768c-jit-b2_seed42": {
+   "torch": "2.14.1+cu130",
+   "torchvision": "0.29.1+cu130",
+   "cuda": "13.0",
+   "cudnn": 92800,
+   "gpu": "NVIDIA L4",
+   "driver": "580.82.07",
+   "cpus": 12,
+   "workers": 2,
+   "rn50": "resnet50-11ad3fa6.pth:11ad3fa62ca79e40",
+   "determinism": "off",
+   "det_actual": false,
+   "cublas_ws": null
+  },
+  "S-768c-jit-b2_seed43": {
+   "torch": "2.14.1+cu130",
+   "torchvision": "0.29.1+cu130",
+   "cuda": "13.0",
+   "cudnn": 92800,
+   "gpu": "NVIDIA L4",
+   "driver": "580.82.07",
+   "cpus": 12,
+   "workers": 2,
+   "rn50": "resnet50-11ad3fa6.pth:11ad3fa62ca79e40",
+   "determinism": "off",
+   "det_actual": false,
+   "cublas_ws": null
+  },
+  "S-768c-jit-b2_seed44": {
+   "torch": "2.14.1+cu130",
+   "torchvision": "0.29.1+cu130",
+   "cuda": "13.0",
+   "cudnn": 92800,
+   "gpu": "NVIDIA L4",
+   "driver": "580.82.07",
+   "cpus": 12,
+   "workers": 2,
+   "rn50": "resnet50-11ad3fa6.pth:11ad3fa62ca79e40",
+   "determinism": "off",
+   "det_actual": false,
+   "cublas_ws": null
+  },
+  "S-384-b2_20pct_seed42": {
+   "torch": "2.14.1+cu130",
+   "torchvision": "0.29.1+cu130",
+   "cuda": "13.0",
+   "cudnn": 92400,
+   "gpu": "NVIDIA L4"
+  },
+  "S-384-b2_lab43_seed42": {
+   "torch": "2.14.1+cu130",
+   "torchvision": "0.29.1+cu130",
+   "cuda": "13.0",
+   "cudnn": 92400,
+   "gpu": "NVIDIA L4"
+  },
+  "S-384-b2_lab44_seed42": {
+   "torch": "2.14.1+cu130",
+   "torchvision": "0.29.1+cu130",
+   "cuda": "13.0",
+   "cudnn": 92400,
+   "gpu": "NVIDIA L4"
+  },
+  "U-384-b2_seed42": {
+   "torch": "2.14.1+cu130",
+   "torchvision": "0.29.1+cu130",
+   "cuda": "13.0",
+   "cudnn": 92400,
+   "gpu": "NVIDIA L4"
+  },
+  "U-384-b2_seed43": {
+   "torch": "2.14.1+cu130",
+   "torchvision": "0.29.1+cu130",
+   "cuda": "13.0",
+   "cudnn": 92400,
+   "gpu": "NVIDIA L4"
+  },
+  "U-384-b2_seed44": {
+   "torch": "2.14.1+cu130",
+   "torchvision": "0.29.1+cu130",
+   "cuda": "13.0",
+   "cudnn": 92400,
+   "gpu": "NVIDIA L4"
+  },
+  "SF-384-b2_seed42": {
+   "torch": "2.14.1+cu130",
+   "torchvision": "0.29.1+cu130",
+   "transformers": "5.24.1",
+   "cuda": "13.0",
+   "cudnn": 92400,
+   "gpu": "NVIDIA L4",
+   "weights": "nvidia/mit-b2"
+  },
+  "SF-384-b2_seed43": {
+   "torch": "2.14.1+cu130",
+   "torchvision": "0.29.1+cu130",
+   "transformers": "5.24.1",
+   "cuda": "13.0",
+   "cudnn": 92400,
+   "gpu": "NVIDIA L4",
+   "weights": "nvidia/mit-b2"
+  },
+  "SF-384-b2_seed44": {
+   "torch": "2.14.1+cu130",
+   "torchvision": "0.29.1+cu130",
+   "transformers": "5.24.1",
+   "cuda": "13.0",
+   "cudnn": 92400,
+   "gpu": "NVIDIA L4",
+   "weights": "nvidia/mit-b2"
+  }
+ }
+}
